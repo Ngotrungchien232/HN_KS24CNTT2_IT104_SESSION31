@@ -1,0 +1,60 @@
+{
+  "post": [
+    {
+      "id": 1,
+      "title": "Xuân trong thơ ca",
+      "image": "https://th.bing.com/th/id/OIP.-6VMHwLBJjgzG-5Bc0cC8gHaF7?w=231&h=184&c=7&r=0&o=7&pid=1.7&rm=3",
+      "date": "2024-01-01",
+      "status": "Ngừng xuất bản",
+      "content": "Nội dung bài viết 1..."
+    },
+    {
+      "id": 2,
+      "title": "thám tử lừng danh conan",
+      "image": "https://thuviensach.vn/img/news/2024/03/larger/14786-tham-tu-lung-danh-conan-1.jpg?v=6520",
+      "date": "2020-10-14",
+      "status": "Đã xuất bản",
+      "content": "nội dung bài viết 2.."
+    },
+    {
+      "id": 3,
+      "title": "Xuân trong thơ ca",
+      "image": "https://th.bing.com/th/id/OIP.-6VMHwLBJjgzG-5Bc0cC8gHaF7?w=231&h=184&c=7&r=0&o=7&pid=1.7&rm=3",
+      "date": "2024-01-01",
+      "status": "Đã xuất bản",
+      "content": "Nội dung bài viết 1..."
+    },
+    {
+      "id": 4,
+      "title": "thám tử lừng danh conan",
+      "image": "https://thuviensach.vn/img/news/2024/03/larger/14786-tham-tu-lung-danh-conan-1.jpg?v=6520",
+      "date": "2020-10-14",
+      "status": "Đã xuất bản",
+      "content": "nội dung bài viết 2.."
+    },
+    {
+      "id": 5,
+      "title": "Xuân trong thơ ca",
+      "image": "https://th.bing.com/th/id/OIP.-6VMHwLBJjgzG-5Bc0cC8gHaF7?w=231&h=184&c=7&r=0&o=7&pid=1.7&rm=3",
+      "date": "2024-01-01",
+      "status": "Đã xuất bản",
+      "content": "Nội dung bài viết 1..."
+    },
+    {
+      "id": 6,
+      "title": "thám tử lừng danh conan",
+      "image": "https://thuviensach.vn/img/news/2024/03/larger/14786-tham-tu-lung-danh-conan-1.jpg?v=6520",
+      "date": "2020-10-14",
+      "status": "Đã xuất bản",
+      "content": "nội dung bài viết 2.."
+    },
+    {
+      "title": "xcvxcvx",
+      "image": "vxcvxcvxcv",
+      "status": "Chưa xuất bản",
+      "content": "vzvzxzvxczv",
+      "date": "18/9/2025",
+      "id": 7
+    }
+  ]
+}
